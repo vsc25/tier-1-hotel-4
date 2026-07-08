@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="GrandStay Banquets - Host weddings, corporate events, and celebrations. Capacity up to 500 guests with custom catering.">
+  <meta property="og:title" content="Banquets & Events | GrandStay Hotel">
+  <link rel="canonical" href="https://client-domain.com/banquets.html">
+  <title>Banquets & Events | GrandStay Hotel & Boutique</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Inter:wght@300;400;500;600;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer">
+  <link rel="stylesheet" href="assets/css/components.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/animations.css">
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+  <header>
+    <nav class="pill-nav" id="pillNav" aria-label="Main navigation">
+      <div class="pill-nav-inner">
+        <a href="index.html" class="pill-logo" aria-label="Hotel Home">Grand<span>Stay</span></a>
+        <button class="pill-toggle" id="pillToggle" aria-expanded="false" aria-controls="pillLinks" aria-label="Toggle navigation menu"><span></span><span></span><span></span></button>
+        <ul class="pill-links" id="pillLinks" role="menubar">
+          <li role="none"><a href="index.html" role="menuitem">Home</a></li>
+          <li role="none"><a href="rooms.html" role="menuitem">Our Rooms</a></li>
+          <li role="none"><a href="restaurant.html" role="menuitem">Restaurant</a></li>
+          <li role="none"><a href="banquets.html" aria-current="page" role="menuitem">Banquets</a></li>
+          <li role="none"><a href="gallery.html" role="menuitem">Gallery</a></li>
+          <li role="none"><a href="contact.html" role="menuitem">Contact</a></li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <section class="page-hero">
+      <div class="container">
+        <h1 style="font-family: var(--font-display); font-size: clamp(2.5rem, 5vw, 3.5rem); color: var(--text-main);">Banquets & Events</h1>
+        <p style="color: rgba(var(--text-main-rgb),0.7); max-width: 600px; margin: 1rem auto 0;">Create unforgettable memories in our stunning event spaces</p>
+      </div>
+    </section>
+
+    <section style="padding: 40px 0;">
+      <div class="container">
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 3rem; align-items: center;">
+          <div>
+            <h2 style="font-family: var(--font-display); font-size: clamp(1.8rem, 3vw, 2.5rem); margin-bottom: 1rem;">Your <span style="color: var(--accent);">Dream Event</span>, Our Perfect Venue</h2>
+            <p style="color: rgba(var(--text-main-rgb),0.8); margin-bottom: 1.5rem;">From intimate gatherings to grand celebrations, our versatile banquet halls provide the perfect backdrop for weddings, corporate events, birthdays, and more.</p>
+            <div style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 1rem; margin-bottom: 2rem;">
+              <div class="glass-card" style="padding: 1rem; text-align: center;">
+                <i class="fas fa-users" style="font-size: 1.5rem; color: var(--primary); margin-bottom: 0.5rem;"></i>
+                <p style="margin: 0; font-weight: 700;">Up to 500 Guests</p>
+              </div>
+              <div class="glass-card" style="padding: 1rem; text-align: center;">
+                <i class="fas fa-utensils" style="font-size: 1.5rem; color: var(--primary); margin-bottom: 0.5rem;"></i>
+                <p style="margin: 0; font-weight: 700;">Custom Catering</p>
+              </div>
+              <div class="glass-card" style="padding: 1rem; text-align: center;">
+                <i class="fas fa-lightbulb" style="font-size: 1.5rem; color: var(--primary); margin-bottom: 0.5rem;"></i>
+                <p style="margin: 0; font-weight: 700;">Modern AV Setup</p>
+              </div>
+              <div class="glass-card" style="padding: 1rem; text-align: center;">
+                <i class="fas fa-car" style="font-size: 1.5rem; color: var(--primary); margin-bottom: 0.5rem;"></i>
+                <p style="margin: 0; font-weight: 700;">Valet Parking</p>
+              </div>
+            </div>
+            <button class="neu-btn neu-btn-accent" onclick="openChatWidget()">
+              <i class="fas fa-quote-right" aria-hidden="true"></i> Get a Quote
+            </button>
+          </div>
+          <div class="glass-card" style="padding: 0; overflow: hidden;">
+            <img src="assets/images/banquet-main.jpg" alt="Grand Banquet Hall decorated for wedding reception" style="width: 100%; height: 400px; object-fit: cover;" loading="lazy">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section style="padding: var(--section-padding); background: linear-gradient(180deg, transparent, rgba(33,150,243,0.03));">
+      <div class="container">
+        <div class="section-header">
+          <h2>Event Types We Host</h2>
+        </div>
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 1.5rem;">
+          <div class="glass-card" style="text-align: center;">
+            <i class="fas fa-heart" style="font-size: 2.5rem; color: var(--accent); margin-bottom: 1rem;"></i>
+            <h4>Weddings</h4>
+            <p style="color: rgba(var(--text-main-rgb),0.7); font-size: 0.9rem;">From engagement to reception, we make your special day perfect</p>
+          </div>
+          <div class="glass-card" style="text-align: center;">
+            <i class="fas fa-briefcase" style="font-size: 2.5rem; color: var(--accent); margin-bottom: 1rem;"></i>
+            <h4>Corporate Events</h4>
+            <p style="color: rgba(var(--text-main-rgb),0.7); font-size: 0.9rem;">Conferences, seminars, team building, and product launches</p>
+          </div>
+          <div class="glass-card" style="text-align: center;">
+            <i class="fas fa-birthday-cake" style="font-size: 2.5rem; color: var(--accent); margin-bottom: 1rem;"></i>
+            <h4>Birthday Parties</h4>
+            <p style="color: rgba(var(--text-main-rgb),0.7); font-size: 0.9rem;">Milestone celebrations with custom themes and entertainment</p>
+          </div>
+          <div class="glass-card" style="text-align: center;">
+            <i class="fas fa-glass-cheers" style="font-size: 2.5rem; color: var(--accent); margin-bottom: 1rem;"></i>
+            <h4>Social Gatherings</h4>
+            <p style="color: rgba(var(--text-main-rgb),0.7); font-size: 0.9rem;">Anniversaries, reunions, and cultural celebrations</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section style="padding: var(--section-padding);">
+      <div class="container">
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 3rem;">
+          <div>
+            <h3 style="font-family: var(--font-display); margin-bottom: 1.5rem;">Hall Setup Options</h3>
+            <table class="data-table">
+              <thead>
+                <tr><th>Setup Type</th><th>Capacity</th><th>Best For</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>Theater Style</td><td>500</td><td>Conferences</td></tr>
+                <tr><td>Banquet Style</td><td>350</td><td>Weddings</td></tr>
+                <tr><td>U-Shape</td><td>80</td><td>Meetings</td></tr>
+                <tr><td>Classroom</td><td>120</td><td>Workshops</td></tr>
+                <tr><td>Cocktail</td><td>400</td><td>Receptions</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div>
+            <h3 style="font-family: var(--font-display); margin-bottom: 1.5rem;">Catering Packages</h3>
+            <div class="glass-card" style="margin-bottom: 1rem;">
+              <h4 style="color: var(--accent); margin-bottom: 0.5rem;">Silver Package</h4>
+              <p style="color: rgba(var(--text-main-rgb),0.7); font-size: 0.9rem; margin: 0;">₹599 per plate - 4 starters, 8 main course items, 3 desserts, welcome drink</p>
+            </div>
+            <div class="glass-card" style="margin-bottom: 1rem;">
+              <h4 style="color: var(--accent); margin-bottom: 0.5rem;">Gold Package</h4>
+              <p style="color: rgba(var(--text-main-rgb),0.7); font-size: 0.9rem; margin: 0;">₹899 per plate - 6 starters, 10 main course items, 5 desserts, live counter, welcome drink</p>
+            </div>
+            <div class="glass-card">
+              <h4 style="color: var(--accent); margin-bottom: 0.5rem;">Platinum Package</h4>
+              <p style="color: rgba(var(--text-main-rgb),0.7); font-size: 0.9rem; margin: 0;">₹1,299 per plate - 8 starters, 12 main course items, premium desserts, 2 live counters, premium bar</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Planning Process -->
+    <section style="padding: var(--section-padding); background: linear-gradient(180deg, transparent, rgba(33,150,243,0.03));">
+      <div class="container">
+        <div class="section-header">
+          <h2>Planning Your Event, Step by Step</h2>
+          <p style="color: rgba(var(--text-main-rgb),0.7); max-width: 600px; margin: 0.5rem auto 0;">From first enquiry to the final toast, our events team is with you at every stage</p>
+        </div>
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 1.5rem;">
+          <div class="glass-card" style="text-align: center;">
+            <div style="font-family: var(--font-display); font-size: 1.8rem; color: var(--accent); margin-bottom: 0.5rem;">01</div>
+            <h4>Share Your Vision</h4>
+            <p style="color: rgba(var(--text-main-rgb),0.7); font-size: 0.9rem;">Tell us the event type, guest count, and date via chat, phone, or a site visit.</p>
+          </div>
+          <div class="glass-card" style="text-align: center;">
+            <div style="font-family: var(--font-display); font-size: 1.8rem; color: var(--accent); margin-bottom: 0.5rem;">02</div>
+            <h4>Customize the Details</h4>
+            <p style="color: rgba(var(--text-main-rgb),0.7); font-size: 0.9rem;">Choose your hall layout, catering package, and decor theme with our coordinators.</p>
+          </div>
+          <div class="glass-card" style="text-align: center;">
+            <div style="font-family: var(--font-display); font-size: 1.8rem; color: var(--accent); margin-bottom: 0.5rem;">03</div>
+            <h4>Confirm & Prepare</h4>
+            <p style="color: rgba(var(--text-main-rgb),0.7); font-size: 0.9rem;">Lock in your date, finalize the menu, and walk through the setup ahead of time.</p>
+          </div>
+          <div class="glass-card" style="text-align: center;">
+            <div style="font-family: var(--font-display); font-size: 1.8rem; color: var(--accent); margin-bottom: 0.5rem;">04</div>
+            <h4>Celebrate</h4>
+            <p style="color: rgba(var(--text-main-rgb),0.7); font-size: 0.9rem;">Our on-site team manages every detail on the day, so you can focus on your guests.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <h3>GrandStay</h3>
+          <p>Experience luxury, comfort, and world-class hospitality.</p>
+          <div class="footer-social">
+            <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fab fa-instagram" aria-hidden="true"></i></a>
+            <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i class="fab fa-facebook-f" aria-hidden="true"></i></a>
+            <a href="https://youtube.com" target="_blank" rel="noopener noreferrer" aria-label="YouTube"><i class="fab fa-youtube" aria-hidden="true"></i></a>
+            <a href="https://tripadvisor.com" target="_blank" rel="noopener noreferrer" aria-label="TripAdvisor"><i class="fas fa-star" aria-hidden="true"></i></a>
+          </div>
+        </div>
+        <div class="footer-links">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="rooms.html">Our Rooms</a></li>
+            <li><a href="restaurant.html">Restaurant</a></li>
+            <li><a href="banquets.html">Banquets</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h4>Contact Info</h4>
+          <ul>
+            <li><i class="fas fa-map-marker-alt" aria-hidden="true" style="color: var(--accent); margin-right: 0.5rem;"></i> 123 Hotel Road, City Center</li>
+            <li><i class="fas fa-phone" aria-hidden="true" style="color: var(--accent); margin-right: 0.5rem;"></i> <a href="tel:+911234567890">+91 12345 67890</a></li>
+            <li><i class="fas fa-envelope" aria-hidden="true" style="color: var(--accent); margin-right: 0.5rem;"></i> <a href="mailto:info@grandstay.com">info@grandstay.com</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h4>Policies</h4>
+          <ul>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Terms of Service</a></li>
+            <li><a href="#">Cancellation Policy</a></li>
+            <li><a href="#">Data Deletion Request</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p> GrandStay Hotel & Boutique. All rights reserved.</p>
+        <p>Built with <i class="fas fa-heart" style="color: var(--agency-teal);"></i> by <a href="https://REPLACE-WITH-CROSSCLOUDAI-WEBSITE.com" target="_blank" rel="noopener noreferrer" class="agency-brand">CrossCloudAI</a> IT Agency, Patna, Bihar</p>
+      </div>
+    </div>
+  </footer>
+
+  <button class="scroll-to-top" id="scrollToTop" aria-label="Scroll to top" title="Scroll to top">
+    <i class="fas fa-chevron-up" aria-hidden="true"></i>
+  </button>
+
+  <aside class="chat-widget" id="chatWidget" aria-label="AI Chat Assistant">
+    <button class="chat-bubble" id="chatBubble" onclick="toggleChat()" aria-label="Open chat assistant" title="Chat with AI Assistant">
+      <i class="fas fa-robot" aria-hidden="true"></i>
+    </button>
+    <div class="chat-panel" id="chatPanel" role="dialog" aria-labelledby="chatTitle" aria-hidden="true">
+      <div class="chat-header">
+        <div class="chat-header-info">
+          <div class="chat-avatar"><i class="fas fa-robot" aria-hidden="true"></i></div>
+          <div class="chat-header-text">
+            <h4 id="chatTitle">GrandStay Assistant</h4>
+            <span><i class="fas fa-circle" style="color: #4CAF50; font-size: 0.5rem;"></i> Online</span>
+          </div>
+        </div>
+        <div class="chat-header-actions">
+          <button class="chat-header-btn lang-btn" id="langEn" onclick="setLanguage('en')" aria-label="English">EN</button>
+          <button class="chat-header-btn lang-btn" id="langHi" onclick="setLanguage('hi')" aria-label="Hindi">HI</button>
+          <button class="chat-header-btn" onclick="toggleChat()" aria-label="Close chat"><i class="fas fa-times" aria-hidden="true"></i></button>
+        </div>
+      </div>
+      <div class="chat-messages" id="chatMessages" role="log" aria-live="polite" aria-atomic="false"></div>
+      <div class="typing-indicator" id="typingIndicator" style="display: none;" aria-hidden="true"><span></span><span></span><span></span></div>
+      <div class="chat-input-area">
+        <input type="text" class="chat-input" id="chatInput" placeholder="Type your message..." aria-label="Type your message" onkeypress="handleChatKeypress(event)">
+        <button class="chat-send-btn" id="chatSendBtn" onclick="sendChatMessage()" aria-label="Send message"><i class="fas fa-paper-plane" aria-hidden="true"></i></button>
+      </div>
+      <div class="honeypot-field" aria-hidden="true"><input type="text" id="website" name="website" tabindex="-1" autocomplete="off"></div>
+    </div>
+  </aside>
+
+  <script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
+  <script src="assets/js/main.js"></script>
+  <script src="assets/js/demo-mode.js"></script>
+  <script src="assets/js/widget.js"></script>
+  <script src="assets/js/chatflow.js"></script>
+</body>
+</html>

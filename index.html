@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Luxury Hotel & Boutique - Experience comfort, elegance, and world-class hospitality. Book your stay today.">
+  <meta name="keywords" content="luxury hotel, boutique hotel, rooms, restaurant, banquets, hospitality">
+  <meta name="author" content="CrossCloudAI">
+  <meta property="og:title" content="Luxury Hotel & Boutique">
+  <meta property="og:description" content="Experience comfort, elegance, and world-class hospitality.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://client-domain.com/">
+  <meta property="og:image" content="https://client-domain.com/assets/images/og-image.jpg">
+  <link rel="canonical" href="https://client-domain.com/">
+  <title>Luxury Hotel & Boutique | Experience World-Class Hospitality</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Inter:wght@300;400;500;600;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer">
+  <link rel="stylesheet" href="assets/css/components.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/animations.css">
+  <link rel="icon" type="image/x-icon" href="assets/images/favicon.ico">
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header>
+    <nav class="pill-nav" id="pillNav" aria-label="Main navigation">
+      <div class="pill-nav-inner">
+        <a href="index.html" class="pill-logo" aria-label="Hotel Home">Grand<span>Stay</span></a>
+        <button class="pill-toggle" id="pillToggle" aria-expanded="false" aria-controls="pillLinks" aria-label="Toggle navigation menu">
+          <span></span><span></span><span></span>
+        </button>
+        <ul class="pill-links" id="pillLinks" role="menubar">
+          <li role="none"><a href="index.html" aria-current="page" role="menuitem">Home</a></li>
+          <li role="none"><a href="rooms.html" role="menuitem">Our Rooms</a></li>
+          <li role="none"><a href="restaurant.html" role="menuitem">Restaurant</a></li>
+          <li role="none"><a href="banquets.html" role="menuitem">Banquets</a></li>
+          <li role="none"><a href="gallery.html" role="menuitem">Gallery</a></li>
+          <li role="none"><a href="contact.html" role="menuitem">Contact</a></li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main-content">
+
+    <section class="hero hero-parallax">
+      <div class="container" style="text-align: center;">
+        <h1 class="hero-animate hero-animate-delay-1" style="font-family: var(--font-display); font-size: clamp(3rem, 6vw, 4.5rem); color: var(--text-main); margin-bottom: 1rem; text-shadow: 0 4px 20px rgba(0,0,0,0.5);">
+          Welcome to <span style="color: var(--accent);">GrandStay</span>
+        </h1>
+        <p class="hero-animate hero-animate-delay-2" style="font-size: clamp(1.1rem, 2vw, 1.5rem); color: rgba(var(--text-main-rgb),0.85); max-width: 600px; margin: 0 auto 2rem; line-height: 1.6;">
+          Experience luxury, comfort, and world-class hospitality in the heart of the city. Your perfect stay begins here.
+        </p>
+        <div class="hero-animate hero-animate-delay-3" style="display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap;">
+          <button class="neu-btn neu-btn-accent" onclick="openChatWidget()" style="font-size: 1.1rem; padding: 16px 40px;">
+            <i class="fas fa-calendar-check" aria-hidden="true"></i> Book Your Stay
+          </button>
+          <a href="rooms.html" class="neu-btn" style="font-size: 1.1rem; padding: 16px 40px;">
+            <i class="fas fa-bed" aria-hidden="true"></i> Explore Rooms
+          </a>
+        </div>
+      </div>
+      <div style="position: absolute; bottom: 30px; left: 50%; transform: translateX(-50%); animation: float 3s ease-in-out infinite;">
+        <i class="fas fa-chevron-down" style="color: var(--accent); font-size: 1.5rem; opacity: 0.7;"></i>
+      </div>
+    </section>
+
+    <section class="trust-bar" aria-label="Trust indicators">
+      <div class="container">
+        <div class="trust-bar-grid">
+          <div class="trust-item">
+            <span class="number">25</span>
+            <span class="label">Luxury Rooms</span>
+          </div>
+          <div class="trust-item">
+            <span class="number">15+</span>
+            <span class="label">Years of Excellence</span>
+          </div>
+          <div class="trust-item">
+            <span class="number">4.8</span>
+            <span class="label">Google Rating</span>
+          </div>
+          <div class="trust-item">
+            <span class="number">10K+</span>
+            <span class="label">Happy Guests</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Hotel Amenities -->
+    <section style="padding: var(--section-padding);">
+      <div class="container">
+        <div class="section-header">
+          <h2>Everything You Need, On-Site</h2>
+          <p style="color: rgba(var(--text-main-rgb),0.7); max-width: 600px; margin: 0.5rem auto 0;">Property-wide facilities designed for both leisure and business travelers</p>
+        </div>
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1.5rem;">
+          <div class="glass-card" style="text-align: center;">
+            <i class="fas fa-wifi" style="font-size: 2rem; color: var(--accent); margin-bottom: 1rem;"></i>
+            <h4>High-Speed WiFi</h4>
+            <p style="color: rgba(var(--text-main-rgb),0.7); font-size: 0.9rem;">Complimentary high-speed internet across the entire property</p>
+          </div>
+          <div class="glass-card" style="text-align: center;">
+            <i class="fas fa-car" style="font-size: 2rem; color: var(--accent); margin-bottom: 1rem;"></i>
+            <h4>Valet Parking</h4>
+            <p style="color: rgba(var(--text-main-rgb),0.7); font-size: 0.9rem;">Complimentary valet parking for all guests, day or night</p>
+          </div>
+          <div class="glass-card" style="text-align: center;">
+            <i class="fas fa-dumbbell" style="font-size: 2rem; color: var(--accent); margin-bottom: 1rem;"></i>
+            <h4>Fitness Center</h4>
+            <p style="color: rgba(var(--text-main-rgb),0.7); font-size: 0.9rem;">A fully equipped gym open around the clock for hotel guests</p>
+          </div>
+          <div class="glass-card" style="text-align: center;">
+            <i class="fas fa-spa" style="font-size: 2rem; color: var(--accent); margin-bottom: 1rem;"></i>
+            <h4>Spa & Wellness</h4>
+            <p style="color: rgba(var(--text-main-rgb),0.7); font-size: 0.9rem;">Rejuvenating massages and wellness treatments on request</p>
+          </div>
+          <div class="glass-card" style="text-align: center;">
+            <i class="fas fa-concierge-bell" style="font-size: 2rem; color: var(--accent); margin-bottom: 1rem;"></i>
+            <h4>24/7 Concierge</h4>
+            <p style="color: rgba(var(--text-main-rgb),0.7); font-size: 0.9rem;">Round-the-clock front desk and concierge support for anything you need</p>
+          </div>
+          <div class="glass-card" style="text-align: center;">
+            <i class="fas fa-plane-departure" style="font-size: 2rem; color: var(--accent); margin-bottom: 1rem;"></i>
+            <h4>Airport Transfers</h4>
+            <p style="color: rgba(var(--text-main-rgb),0.7); font-size: 0.9rem;">Convenient pickup and drop-off arranged on request</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section style="padding: var(--section-padding);">
+      <div class="container">
+        <div class="section-header">
+          <h2>Our Signature Rooms</h2>
+          <p>Choose from our carefully curated selection of rooms designed for your comfort</p>
+        </div>
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem; margin-top: 3rem;">
+
+          <article class="room-card">
+            <div class="img-zoom-container" style="height: 240px; overflow: hidden; border-radius: 16px 16px 0 0;">
+              <img src="assets/images/room-standard.jpg" alt="Standard Room with comfortable bed and modern amenities" class="room-card-image" loading="lazy">
+            </div>
+            <div class="room-card-content">
+              <h3>Standard Room</h3>
+              <p class="price">Rs.2,500 <span>/ night</span></p>
+              <p style="color: rgba(var(--text-main-rgb),0.7); font-size: 0.95rem;">Comfortable and cozy, perfect for solo travelers or couples.</p>
+              <div class="amenities">
+                <span class="amenity-tag"><i class="fas fa-wifi" aria-hidden="true"></i> WiFi</span>
+                <span class="amenity-tag"><i class="fas fa-snowflake" aria-hidden="true"></i> AC</span>
+                <span class="amenity-tag"><i class="fas fa-tv" aria-hidden="true"></i> TV</span>
+                <span class="amenity-tag"><i class="fas fa-mug-hot" aria-hidden="true"></i> Breakfast</span>
+              </div>
+              <button class="neu-btn neu-btn-primary" onclick="openChatWidget()" style="width: 100%; margin-top: 1rem;">Check Availability</button>
+            </div>
+          </article>
+
+          <article class="room-card">
+            <div class="img-zoom-container" style="height: 240px; overflow: hidden; border-radius: 16px 16px 0 0;">
+              <img src="assets/images/room-deluxe.jpg" alt="Deluxe Room with king bed and city view" class="room-card-image" loading="lazy">
+            </div>
+            <div class="room-card-content">
+              <h3>Deluxe Room</h3>
+              <p class="price">Rs.4,500 <span>/ night</span></p>
+              <p style="color: rgba(var(--text-main-rgb),0.7); font-size: 0.95rem;">Spacious room with premium amenities and stunning city views.</p>
+              <div class="amenities">
+                <span class="amenity-tag"><i class="fas fa-wifi" aria-hidden="true"></i> WiFi</span>
+                <span class="amenity-tag"><i class="fas fa-snowflake" aria-hidden="true"></i> AC</span>
+                <span class="amenity-tag"><i class="fas fa-tv" aria-hidden="true"></i> Smart TV</span>
+                <span class="amenity-tag"><i class="fas fa-coffee" aria-hidden="true"></i> Mini Bar</span>
+              </div>
+              <button class="neu-btn neu-btn-primary" onclick="openChatWidget()" style="width: 100%; margin-top: 1rem;">Check Availability</button>
+            </div>
+          </article>
+
+          <article class="room-card">
+            <div class="img-zoom-container" style="height: 240px; overflow: hidden; border-radius: 16px 16px 0 0;">
+              <img src="assets/images/room-suite.jpg" alt="Luxury Suite with living area and jacuzzi" class="room-card-image" loading="lazy">
+            </div>
+            <div class="room-card-content">
+              <h3>Presidential Suite</h3>
+              <p class="price">Rs.8,500 <span>/ night</span></p>
+              <p style="color: rgba(var(--text-main-rgb),0.7); font-size: 0.95rem;">Ultimate luxury with separate living area, jacuzzi, and butler service.</p>
+              <div class="amenities">
+                <span class="amenity-tag"><i class="fas fa-wifi" aria-hidden="true"></i> WiFi</span>
+                <span class="amenity-tag"><i class="fas fa-hot-tub" aria-hidden="true"></i> Jacuzzi</span>
+                <span class="amenity-tag"><i class="fas fa-utensils" aria-hidden="true"></i> Dining</span>
+                <span class="amenity-tag"><i class="fas fa-concierge-bell" aria-hidden="true"></i> Butler</span>
+              </div>
+              <button class="neu-btn neu-btn-primary" onclick="openChatWidget()" style="width: 100%; margin-top: 1rem;">Check Availability</button>
+            </div>
+          </article>
+        </div>
+        <div style="text-align: center; margin-top: 3rem;">
+          <a href="rooms.html" class="neu-btn">View All Rooms <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+        </div>
+      </div>
+    </section>
+
+    <section style="padding: var(--section-padding); background: linear-gradient(180deg, transparent, rgba(33,150,243,0.03));">
+      <div class="container">
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 3rem; align-items: center;">
+          <div>
+            <h2 style="font-family: var(--font-display); font-size: clamp(2rem, 4vw, 2.8rem); margin-bottom: 1rem;">Fine Dining at <span style="color: var(--accent);">The Grand Table</span></h2>
+            <p style="color: rgba(var(--text-main-rgb),0.8); margin-bottom: 1.5rem;">Savor exquisite cuisines crafted by our award-winning chefs. From authentic Indian delicacies to international favorites, every meal is a culinary journey.</p>
+            <ul style="list-style: none; margin-bottom: 2rem;">
+              <li style="padding: 0.5rem 0; color: rgba(var(--text-main-rgb),0.8);"><i class="fas fa-check-circle" style="color: var(--accent); margin-right: 0.5rem;"></i> Multi-cuisine Restaurant</li>
+              <li style="padding: 0.5rem 0; color: rgba(var(--text-main-rgb),0.8);"><i class="fas fa-check-circle" style="color: var(--accent); margin-right: 0.5rem;"></i> 24/7 Room Service</li>
+              <li style="padding: 0.5rem 0; color: rgba(var(--text-main-rgb),0.8);"><i class="fas fa-check-circle" style="color: var(--accent); margin-right: 0.5rem;"></i> Live Cooking Stations</li>
+              <li style="padding: 0.5rem 0; color: rgba(var(--text-main-rgb),0.8);"><i class="fas fa-check-circle" style="color: var(--accent); margin-right: 0.5rem;"></i> Special Dietary Options</li>
+            </ul>
+            <a href="restaurant.html" class="neu-btn neu-btn-primary"><i class="fas fa-utensils" aria-hidden="true"></i> Reserve a Table</a>
+          </div>
+          <div class="glass-card" style="padding: 0; overflow: hidden;">
+            <img src="assets/images/restaurant.jpg" alt="The Grand Table restaurant interior" style="width: 100%; height: 350px; object-fit: cover;" loading="lazy">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section style="padding: var(--section-padding);">
+      <div class="container">
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 3rem; align-items: center;">
+          <div class="glass-card" style="padding: 0; overflow: hidden; order: 2;">
+            <img src="assets/images/banquet.jpg" alt="Grand Banquet Hall setup for wedding" style="width: 100%; height: 350px; object-fit: cover;" loading="lazy">
+          </div>
+          <div style="order: 1;">
+            <h2 style="font-family: var(--font-display); font-size: clamp(2rem, 4vw, 2.8rem); margin-bottom: 1rem;">Host Your <span style="color: var(--accent);">Dream Event</span></h2>
+            <p style="color: rgba(var(--text-main-rgb),0.8); margin-bottom: 1.5rem;">From intimate gatherings to grand celebrations, our banquet halls provide the perfect setting for weddings, corporate events, and special occasions.</p>
+            <div style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 1rem; margin-bottom: 2rem;">
+              <div class="glass-card" style="padding: 1rem; text-align: center;"><i class="fas fa-users" style="font-size: 1.5rem; color: var(--primary); margin-bottom: 0.5rem;"></i><p style="margin: 0; font-weight: 700;">Up to 500 Guests</p></div>
+              <div class="glass-card" style="padding: 1rem; text-align: center;"><i class="fas fa-utensils" style="font-size: 1.5rem; color: var(--primary); margin-bottom: 0.5rem;"></i><p style="margin: 0; font-weight: 700;">Custom Catering</p></div>
+              <div class="glass-card" style="padding: 1rem; text-align: center;"><i class="fas fa-lightbulb" style="font-size: 1.5rem; color: var(--primary); margin-bottom: 0.5rem;"></i><p style="margin: 0; font-weight: 700;">Modern AV Setup</p></div>
+              <div class="glass-card" style="padding: 1rem; text-align: center;"><i class="fas fa-car" style="font-size: 1.5rem; color: var(--primary); margin-bottom: 0.5rem;"></i><p style="margin: 0; font-weight: 700;">Valet Parking</p></div>
+            </div>
+            <a href="banquets.html" class="neu-btn neu-btn-primary"><i class="fas fa-quote-right" aria-hidden="true"></i> Get a Quote</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="google-reviews" aria-label="Customer reviews">
+      <div class="container">
+        <div class="section-header">
+          <h2>What Our Guests Say</h2>
+          <p>Real reviews from real guests on Google</p>
+        </div>
+        <div class="reviews-embed" id="googleReviewsEmbed">
+          <div style="padding: 3rem; text-align: center;">
+            <i class="fab fa-google" style="font-size: 3rem; color: var(--primary); margin-bottom: 1rem;"></i>
+            <p style="color: rgba(var(--text-main-rgb),0.6);">Google Reviews widget will be embedded here via EmbedSocial/Elfsight</p>
+            <div style="margin-top: 1.5rem;">
+              <span style="font-size: 2rem; color: var(--accent);">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+              <p style="margin-top: 0.5rem; font-weight: 700;">4.8 out of 5</p>
+              <p style="font-size: 0.9rem; color: rgba(var(--text-main-rgb),0.5);">Based on 500+ reviews</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section style="padding: var(--section-padding); background: linear-gradient(135deg, rgba(33,150,243,0.1), rgba(15,204,197,0.05));">
+      <div class="container" style="text-align: center;">
+        <h2 style="font-family: var(--font-display); font-size: clamp(2rem, 4vw, 3rem); margin-bottom: 1rem;">Ready for an Unforgettable Stay?</h2>
+        <p style="color: rgba(var(--text-main-rgb),0.8); max-width: 600px; margin: 0 auto 2rem; font-size: 1.1rem;">Book directly through our AI assistant and get exclusive deals, instant confirmation, and personalized recommendations.</p>
+        <button class="neu-btn neu-btn-accent" onclick="openChatWidget()" style="font-size: 1.2rem; padding: 18px 48px;">
+          <i class="fas fa-robot" aria-hidden="true"></i> Chat with Our AI Assistant
+        </button>
+        <p style="margin-top: 1rem; font-size: 0.85rem; color: rgba(var(--text-main-rgb),0.5);"><i class="fab fa-whatsapp" aria-hidden="true"></i> Or connect via WhatsApp at the end of your chat</p>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <h3>GrandStay</h3>
+          <p>Experience luxury, comfort, and world-class hospitality. Your perfect stay begins at GrandStay Hotel & Boutique.</p>
+          <div class="footer-social">
+            <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fab fa-instagram" aria-hidden="true"></i></a>
+            <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i class="fab fa-facebook-f" aria-hidden="true"></i></a>
+            <a href="https://youtube.com" target="_blank" rel="noopener noreferrer" aria-label="YouTube"><i class="fab fa-youtube" aria-hidden="true"></i></a>
+            <a href="https://tripadvisor.com" target="_blank" rel="noopener noreferrer" aria-label="TripAdvisor"><i class="fas fa-star" aria-hidden="true"></i></a>
+          </div>
+        </div>
+        <div class="footer-links">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="rooms.html">Our Rooms</a></li>
+            <li><a href="restaurant.html">Restaurant</a></li>
+            <li><a href="banquets.html">Banquets</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h4>Contact Info</h4>
+          <ul>
+            <li><i class="fas fa-map-marker-alt" aria-hidden="true" style="color: var(--accent); margin-right: 0.5rem;"></i> 123 Hotel Road, City Center</li>
+            <li><i class="fas fa-phone" aria-hidden="true" style="color: var(--accent); margin-right: 0.5rem;"></i> <a href="tel:+911234567890">+91 12345 67890</a></li>
+            <li><i class="fas fa-envelope" aria-hidden="true" style="color: var(--accent); margin-right: 0.5rem;"></i> <a href="mailto:info@grandstay.com">info@grandstay.com</a></li>
+            <li><i class="fas fa-clock" aria-hidden="true" style="color: var(--accent); margin-right: 0.5rem;"></i> Check-in: 12:00 PM | Check-out: 11:00 AM</li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h4>Policies</h4>
+          <ul>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Terms of Service</a></li>
+            <li><a href="#">Cancellation Policy</a></li>
+            <li><a href="#">Data Deletion Request</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p> GrandStay Hotel & Boutique. All rights reserved.</p>
+        <p>Built with <i class="fas fa-heart" style="color: var(--agency-teal);"></i> by <a href="https://REPLACE-WITH-CROSSCLOUDAI-WEBSITE.com" target="_blank" rel="noopener noreferrer" class="agency-brand">CrossCloudAI</a> IT Agency, Patna, Bihar</p>
+      </div>
+    </div>
+  </footer>
+
+  <button class="scroll-to-top" id="scrollToTop" aria-label="Scroll to top" title="Scroll to top">
+    <i class="fas fa-chevron-up" aria-hidden="true"></i>
+  </button>
+
+  <aside class="chat-widget" id="chatWidget" aria-label="AI Chat Assistant">
+    <button class="chat-bubble" id="chatBubble" onclick="toggleChat()" aria-label="Open chat assistant" title="Chat with AI Assistant">
+      <i class="fas fa-robot" aria-hidden="true"></i>
+    </button>
+    <div class="chat-panel" id="chatPanel" role="dialog" aria-labelledby="chatTitle" aria-hidden="true">
+      <div class="chat-header">
+        <div class="chat-header-info">
+          <div class="chat-avatar"><i class="fas fa-robot" aria-hidden="true"></i></div>
+          <div class="chat-header-text">
+            <h4 id="chatTitle">GrandStay Assistant</h4>
+            <span><i class="fas fa-circle" style="color: #4CAF50; font-size: 0.5rem;"></i> Online</span>
+          </div>
+        </div>
+        <div class="chat-header-actions">
+          <button class="chat-header-btn lang-btn active" id="langEn" onclick="setLanguage('en')" aria-label="English">EN</button>
+          <button class="chat-header-btn lang-btn" id="langHi" onclick="setLanguage('hi')" aria-label="Hindi">HI</button>
+          <button class="chat-header-btn" onclick="toggleChat()" aria-label="Close chat"><i class="fas fa-times" aria-hidden="true"></i></button>
+        </div>
+      </div>
+      <div class="chat-messages" id="chatMessages" role="log" aria-live="polite" aria-atomic="false"></div>
+      <div class="typing-indicator" id="typingIndicator" style="display: none;" aria-hidden="true"><span></span><span></span><span></span></div>
+      <div class="chat-input-area">
+        <input type="text" class="chat-input" id="chatInput" placeholder="Type your message..." aria-label="Type your message" onkeypress="handleChatKeypress(event)">
+        <button class="chat-send-btn" id="chatSendBtn" onclick="sendChatMessage()" aria-label="Send message"><i class="fas fa-paper-plane" aria-hidden="true"></i></button>
+      </div>
+      <div class="honeypot-field" aria-hidden="true"><input type="text" id="website" name="website" tabindex="-1" autocomplete="off"></div>
+    </div>
+  </aside>
+
+  <script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
+  <script src="assets/js/main.js"></script>
+  <script src="assets/js/demo-mode.js"></script>
+  <script src="assets/js/widget.js"></script>
+  <script src="assets/js/chatflow.js"></script>
+</body>
+</html>

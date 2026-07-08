@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="The Grand Table - Fine dining restaurant at GrandStay Hotel. Multi-cuisine, live cooking, and special dietary options.">
+  <meta property="og:title" content="Restaurant | GrandStay Hotel">
+  <meta property="og:description" content="Fine dining with multi-cuisine options">
+  <link rel="canonical" href="https://client-domain.com/restaurant.html">
+  <title>Restaurant & F&B | GrandStay Hotel & Boutique</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Inter:wght@300;400;500;600;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer">
+  <link rel="stylesheet" href="assets/css/components.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/animations.css">
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header>
+    <nav class="pill-nav" id="pillNav" aria-label="Main navigation">
+      <div class="pill-nav-inner">
+        <a href="index.html" class="pill-logo" aria-label="Hotel Home">Grand<span>Stay</span></a>
+        <button class="pill-toggle" id="pillToggle" aria-expanded="false" aria-controls="pillLinks" aria-label="Toggle navigation menu">
+          <span></span><span></span><span></span>
+        </button>
+        <ul class="pill-links" id="pillLinks" role="menubar">
+          <li role="none"><a href="index.html" role="menuitem">Home</a></li>
+          <li role="none"><a href="rooms.html" role="menuitem">Our Rooms</a></li>
+          <li role="none"><a href="restaurant.html" aria-current="page" role="menuitem">Restaurant</a></li>
+          <li role="none"><a href="banquets.html" role="menuitem">Banquets</a></li>
+          <li role="none"><a href="gallery.html" role="menuitem">Gallery</a></li>
+          <li role="none"><a href="contact.html" role="menuitem">Contact</a></li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <section class="page-hero">
+      <div class="container">
+        <h1 style="font-family: var(--font-display); font-size: clamp(2.5rem, 5vw, 3.5rem); color: var(--text-main);">The Grand Table</h1>
+        <p style="color: rgba(var(--text-main-rgb),0.7); max-width: 600px; margin: 1rem auto 0;">A culinary journey through authentic flavors and world-class dining</p>
+      </div>
+    </section>
+
+    <!-- Restaurant Hero -->
+    <section style="padding: 40px 0;">
+      <div class="container">
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 3rem; align-items: center;">
+          <div>
+            <h2 style="font-family: var(--font-display); font-size: clamp(1.8rem, 3vw, 2.5rem); margin-bottom: 1rem;">Where Every Meal is a <span style="color: var(--accent);">Celebration</span></h2>
+            <p style="color: rgba(var(--text-main-rgb),0.8); margin-bottom: 1.5rem;">Our award-winning chefs bring you the finest culinary experiences. From traditional Indian delicacies to international gourmet dishes, every plate tells a story.</p>
+            <div style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 1rem; margin-bottom: 2rem;">
+              <div class="glass-card" style="padding: 1rem; text-align: center;">
+                <i class="fas fa-utensils" style="font-size: 1.5rem; color: var(--primary); margin-bottom: 0.5rem;"></i>
+                <p style="margin: 0; font-weight: 700;">Multi-Cuisine</p>
+              </div>
+              <div class="glass-card" style="padding: 1rem; text-align: center;">
+                <i class="fas fa-leaf" style="font-size: 1.5rem; color: var(--primary); margin-bottom: 0.5rem;"></i>
+                <p style="margin: 0; font-weight: 700;">Veg & Non-Veg</p>
+              </div>
+              <div class="glass-card" style="padding: 1rem; text-align: center;">
+                <i class="fas fa-fire" style="font-size: 1.5rem; color: var(--primary); margin-bottom: 0.5rem;"></i>
+                <p style="margin: 0; font-weight: 700;">Live Cooking</p>
+              </div>
+              <div class="glass-card" style="padding: 1rem; text-align: center;">
+                <i class="fas fa-certificate" style="font-size: 1.5rem; color: var(--primary); margin-bottom: 0.5rem;"></i>
+                <p style="margin: 0; font-weight: 700;">FSSAI Certified</p>
+              </div>
+            </div>
+            <button class="neu-btn neu-btn-accent" onclick="openChatWidget()">
+              <i class="fas fa-calendar-alt" aria-hidden="true"></i> Reserve a Table
+            </button>
+          </div>
+          <div class="glass-card" style="padding: 0; overflow: hidden;">
+            <img src="assets/images/restaurant-main.jpg" alt="The Grand Table restaurant interior with elegant dining setup" style="width: 100%; height: 400px; object-fit: cover;" loading="lazy">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Cuisines -->
+    <section style="padding: var(--section-padding); background: linear-gradient(180deg, transparent, rgba(33,150,243,0.03));">
+      <div class="container">
+        <div class="section-header">
+          <h2>Our Cuisines</h2>
+          <p>Explore flavors from around the world</p>
+        </div>
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 1.5rem;">
+          <div class="glass-card" style="text-align: center;">
+            <i class="fas fa-pepper-hot" style="font-size: 2.5rem; color: var(--accent); margin-bottom: 1rem;"></i>
+            <h4>Indian</h4>
+            <p style="color: rgba(var(--text-main-rgb),0.7); font-size: 0.9rem;">Authentic North Indian, South Indian, and Mughlai specialties</p>
+          </div>
+          <div class="glass-card" style="text-align: center;">
+            <i class="fas fa-bowl-rice" style="font-size: 2.5rem; color: var(--accent); margin-bottom: 1rem;"></i>
+            <h4>Chinese</h4>
+            <p style="color: rgba(var(--text-main-rgb),0.7); font-size: 0.9rem;">Szechuan, Cantonese, and Indo-Chinese favorites</p>
+          </div>
+          <div class="glass-card" style="text-align: center;">
+            <i class="fas fa-pizza-slice" style="font-size: 2.5rem; color: var(--accent); margin-bottom: 1rem;"></i>
+            <h4>Continental</h4>
+            <p style="color: rgba(var(--text-main-rgb),0.7); font-size: 0.9rem;">Italian, Mediterranean, and European classics</p>
+          </div>
+          <div class="glass-card" style="text-align: center;">
+            <i class="fas fa-bread-slice" style="font-size: 2.5rem; color: var(--accent); margin-bottom: 1rem;"></i>
+            <h4>Bakery & Desserts</h4>
+            <p style="color: rgba(var(--text-main-rgb),0.7); font-size: 0.9rem;">Fresh breads, pastries, cakes, and artisan desserts</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Meal Timings & Pricing -->
+    <section style="padding: var(--section-padding);">
+      <div class="container">
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 3rem;">
+          <div>
+            <h3 style="font-family: var(--font-display); margin-bottom: 1.5rem;">Meal Timings</h3>
+            <table class="data-table">
+              <thead>
+                <tr><th>Meal</th><th>Timing</th><th>Price Range</th></tr>
+              </thead>
+              <tbody>
+                <tr><td><i class="fas fa-coffee" style="color: var(--accent); margin-right: 0.5rem;"></i> Breakfast</td><td>7:00 AM - 10:30 AM</td><td>₹299 - ₹599</td></tr>
+                <tr><td><i class="fas fa-hamburger" style="color: var(--accent); margin-right: 0.5rem;"></i> Lunch</td><td>12:00 PM - 3:30 PM</td><td>₹499 - ₹999</td></tr>
+                <tr><td><i class="fas fa-moon" style="color: var(--accent); margin-right: 0.5rem;"></i> Dinner</td><td>7:00 PM - 11:00 PM</td><td>₹699 - ₹1,499</td></tr>
+                <tr><td><i class="fas fa-clock" style="color: var(--accent); margin-right: 0.5rem;"></i> Room Service</td><td>24/7</td><td>Menu rates + 20%</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div>
+            <h3 style="font-family: var(--font-display); margin-bottom: 1.5rem;">Special Features</h3>
+            <ul style="list-style: none;">
+              <li style="padding: 0.75rem 0; border-bottom: 1px solid var(--glass-border); color: rgba(var(--text-main-rgb),0.8);"><i class="fas fa-check" style="color: var(--accent); margin-right: 0.75rem;"></i> Live Tandoor & Grills</li>
+              <li style="padding: 0.75rem 0; border-bottom: 1px solid var(--glass-border); color: rgba(var(--text-main-rgb),0.8);"><i class="fas fa-check" style="color: var(--accent); margin-right: 0.75rem;"></i> Jain & Vegan Options</li>
+              <li style="padding: 0.75rem 0; border-bottom: 1px solid var(--glass-border); color: rgba(var(--text-main-rgb),0.8);"><i class="fas fa-check" style="color: var(--accent); margin-right: 0.75rem;"></i> Customizable Spice Levels</li>
+              <li style="padding: 0.75rem 0; border-bottom: 1px solid var(--glass-border); color: rgba(var(--text-main-rgb),0.8);"><i class="fas fa-check" style="color: var(--accent); margin-right: 0.75rem;"></i> Kids' Menu Available</li>
+              <li style="padding: 0.75rem 0; color: rgba(var(--text-main-rgb),0.8);"><i class="fas fa-check" style="color: var(--accent); margin-right: 0.75rem;"></i> Private Dining Room</li>
+            </ul>
+            <div class="glass-card" style="margin-top: 1.5rem; border-left: 4px solid var(--accent);">
+              <p style="margin: 0; font-size: 0.9rem; color: rgba(var(--text-main-rgb),0.7);"><i class="fas fa-info-circle" style="color: var(--accent);"></i> <strong>Per-plate range:</strong> ₹499 - ₹1,499 depending on cuisine and selection. Special packages available for groups.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Chef's Signature Dishes -->
+    <section style="padding: var(--section-padding); background: linear-gradient(180deg, transparent, rgba(33,150,243,0.03));">
+      <div class="container">
+        <div class="section-header">
+          <h2>Chef's Signature Dishes</h2>
+          <p style="color: rgba(var(--text-main-rgb),0.7); max-width: 600px; margin: 0.5rem auto 0;">A few favorites our guests keep coming back for</p>
+        </div>
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 1.5rem;">
+          <div class="glass-card">
+            <i class="fas fa-drumstick-bite" style="font-size: 2rem; color: var(--accent); margin-bottom: 1rem;"></i>
+            <h4>Tandoori Murgh Malai</h4>
+            <p style="color: rgba(var(--text-main-rgb),0.7); font-size: 0.95rem;">Boneless chicken marinated overnight in cream and cardamom, finished in the live tandoor.</p>
+          </div>
+          <div class="glass-card">
+            <i class="fas fa-seedling" style="font-size: 2rem; color: var(--accent); margin-bottom: 1rem;"></i>
+            <h4>Paneer Lababdar</h4>
+            <p style="color: rgba(var(--text-main-rgb),0.7); font-size: 0.95rem;">Cottage cheese simmered in a rich tomato-cashew gravy, a vegetarian favorite from The Grand Table.</p>
+          </div>
+          <div class="glass-card">
+            <i class="fas fa-fish" style="font-size: 2rem; color: var(--accent); margin-bottom: 1rem;"></i>
+            <h4>Wok-Tossed Basil Prawns</h4>
+            <p style="color: rgba(var(--text-main-rgb),0.7); font-size: 0.95rem;">A guest favorite from our Indo-Chinese counter, tossed fresh at the live cooking station.</p>
+          </div>
+          <div class="glass-card">
+            <i class="fas fa-ice-cream" style="font-size: 2rem; color: var(--accent); margin-bottom: 1rem;"></i>
+            <h4>Saffron Phirni</h4>
+            <p style="color: rgba(var(--text-main-rgb),0.7); font-size: 0.95rem;">A traditional rice pudding infused with saffron and pistachio, the perfect close to any meal.</p>
+          </div>
+        </div>
+        <p style="text-align: center; color: rgba(var(--text-main-rgb),0.5); font-size: 0.85rem; margin-top: 1.5rem;">Menu items are subject to seasonal availability. Ask our staff about today's specials.</p>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <h3>GrandStay</h3>
+          <p>Experience luxury, comfort, and world-class hospitality. Your perfect stay begins at GrandStay Hotel & Boutique.</p>
+          <div class="footer-social">
+            <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fab fa-instagram" aria-hidden="true"></i></a>
+            <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i class="fab fa-facebook-f" aria-hidden="true"></i></a>
+            <a href="https://youtube.com" target="_blank" rel="noopener noreferrer" aria-label="YouTube"><i class="fab fa-youtube" aria-hidden="true"></i></a>
+            <a href="https://tripadvisor.com" target="_blank" rel="noopener noreferrer" aria-label="TripAdvisor"><i class="fas fa-star" aria-hidden="true"></i></a>
+          </div>
+        </div>
+        <div class="footer-links">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="rooms.html">Our Rooms</a></li>
+            <li><a href="restaurant.html">Restaurant</a></li>
+            <li><a href="banquets.html">Banquets</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h4>Contact Info</h4>
+          <ul>
+            <li><i class="fas fa-map-marker-alt" aria-hidden="true" style="color: var(--accent); margin-right: 0.5rem;"></i> 123 Hotel Road, City Center</li>
+            <li><i class="fas fa-phone" aria-hidden="true" style="color: var(--accent); margin-right: 0.5rem;"></i> <a href="tel:+911234567890">+91 12345 67890</a></li>
+            <li><i class="fas fa-envelope" aria-hidden="true" style="color: var(--accent); margin-right: 0.5rem;"></i> <a href="mailto:info@grandstay.com">info@grandstay.com</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h4>Policies</h4>
+          <ul>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Terms of Service</a></li>
+            <li><a href="#">Cancellation Policy</a></li>
+            <li><a href="#">Data Deletion Request</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p> GrandStay Hotel & Boutique. All rights reserved.</p>
+        <p>Built with <i class="fas fa-heart" style="color: var(--agency-teal);"></i> by <a href="https://REPLACE-WITH-CROSSCLOUDAI-WEBSITE.com" target="_blank" rel="noopener noreferrer" class="agency-brand">CrossCloudAI</a> IT Agency, Patna, Bihar</p>
+      </div>
+    </div>
+  </footer>
+
+  <button class="scroll-to-top" id="scrollToTop" aria-label="Scroll to top" title="Scroll to top">
+    <i class="fas fa-chevron-up" aria-hidden="true"></i>
+  </button>
+
+  <aside class="chat-widget" id="chatWidget" aria-label="AI Chat Assistant">
+    <button class="chat-bubble" id="chatBubble" onclick="toggleChat()" aria-label="Open chat assistant" title="Chat with AI Assistant">
+      <i class="fas fa-robot" aria-hidden="true"></i>
+    </button>
+    <div class="chat-panel" id="chatPanel" role="dialog" aria-labelledby="chatTitle" aria-hidden="true">
+      <div class="chat-header">
+        <div class="chat-header-info">
+          <div class="chat-avatar"><i class="fas fa-robot" aria-hidden="true"></i></div>
+          <div class="chat-header-text">
+            <h4 id="chatTitle">GrandStay Assistant</h4>
+            <span><i class="fas fa-circle" style="color: #4CAF50; font-size: 0.5rem;"></i> Online</span>
+          </div>
+        </div>
+        <div class="chat-header-actions">
+          <button class="chat-header-btn lang-btn" id="langEn" onclick="setLanguage('en')" aria-label="English">EN</button>
+          <button class="chat-header-btn lang-btn" id="langHi" onclick="setLanguage('hi')" aria-label="Hindi">HI</button>
+          <button class="chat-header-btn" onclick="toggleChat()" aria-label="Close chat"><i class="fas fa-times" aria-hidden="true"></i></button>
+        </div>
+      </div>
+      <div class="chat-messages" id="chatMessages" role="log" aria-live="polite" aria-atomic="false"></div>
+      <div class="typing-indicator" id="typingIndicator" style="display: none;" aria-hidden="true"><span></span><span></span><span></span></div>
+      <div class="chat-input-area">
+        <input type="text" class="chat-input" id="chatInput" placeholder="Type your message..." aria-label="Type your message" onkeypress="handleChatKeypress(event)">
+        <button class="chat-send-btn" id="chatSendBtn" onclick="sendChatMessage()" aria-label="Send message"><i class="fas fa-paper-plane" aria-hidden="true"></i></button>
+      </div>
+      <div class="honeypot-field" aria-hidden="true"><input type="text" id="website" name="website" tabindex="-1" autocomplete="off"></div>
+    </div>
+  </aside>
+
+  <script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
+  <script src="assets/js/main.js"></script>
+  <script src="assets/js/demo-mode.js"></script>
+  <script src="assets/js/widget.js"></script>
+  <script src="assets/js/chatflow.js"></script>
+</body>
+</html>

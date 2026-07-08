@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="GrandStay Hotel Gallery - Explore our rooms, lobby, banquet, restaurant, and exterior through stunning photos.">
+  <meta property="og:title" content="Gallery | GrandStay Hotel">
+  <link rel="canonical" href="https://client-domain.com/gallery.html">
+  <title>Gallery | GrandStay Hotel & Boutique</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Inter:wght@300;400;500;600;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.4/css/lightbox.min.css">
+  <link rel="stylesheet" href="assets/css/components.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/animations.css">
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+  <header>
+    <nav class="pill-nav" id="pillNav" aria-label="Main navigation">
+      <div class="pill-nav-inner">
+        <a href="index.html" class="pill-logo" aria-label="Hotel Home">Grand<span>Stay</span></a>
+        <button class="pill-toggle" id="pillToggle" aria-expanded="false" aria-controls="pillLinks" aria-label="Toggle navigation menu"><span></span><span></span><span></span></button>
+        <ul class="pill-links" id="pillLinks" role="menubar">
+          <li role="none"><a href="index.html" role="menuitem">Home</a></li>
+          <li role="none"><a href="rooms.html" role="menuitem">Our Rooms</a></li>
+          <li role="none"><a href="restaurant.html" role="menuitem">Restaurant</a></li>
+          <li role="none"><a href="banquets.html" role="menuitem">Banquets</a></li>
+          <li role="none"><a href="gallery.html" aria-current="page" role="menuitem">Gallery</a></li>
+          <li role="none"><a href="contact.html" role="menuitem">Contact</a></li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <section class="page-hero">
+      <div class="container">
+        <h1 style="font-family: var(--font-display); font-size: clamp(2.5rem, 5vw, 3.5rem); color: var(--text-main);">Our Gallery</h1>
+        <p style="color: rgba(var(--text-main-rgb),0.7); max-width: 600px; margin: 1rem auto 0;">A visual journey through GrandStay Hotel & Boutique</p>
+      </div>
+    </section>
+
+    <!-- Gallery Filter -->
+    <section style="padding: 20px 0;">
+      <div class="container" style="text-align: center;">
+        <div style="display: inline-flex; gap: 0.5rem; flex-wrap: wrap; justify-content: center;">
+          <button class="gallery-filter-btn active" data-filter="all" aria-pressed="true">All</button>
+          <button class="gallery-filter-btn" data-filter="rooms" aria-pressed="false">Rooms</button>
+          <button class="gallery-filter-btn" data-filter="lobby" aria-pressed="false">Lobby</button>
+          <button class="gallery-filter-btn" data-filter="banquet" aria-pressed="false">Banquet</button>
+          <button class="gallery-filter-btn" data-filter="restaurant" aria-pressed="false">Restaurant</button>
+          <button class="gallery-filter-btn" data-filter="exterior" aria-pressed="false">Exterior</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Gallery Grid -->
+    <section style="padding: var(--section-padding);">
+      <div class="container">
+        <div class="gallery-grid">
+          <figure class="gallery-item" data-category="rooms">
+            <a href="assets/images/gallery/room-1.jpg" data-lightbox="gallery" data-title="Standard Room">
+              <img src="assets/images/gallery/room-1-thumb.jpg" data-src="assets/images/gallery/room-1.jpg" alt="Standard Room with comfortable queen bed" loading="lazy">
+              <div class="gallery-item-overlay"><span>Standard Room</span></div>
+            </a>
+          </figure>
+          <figure class="gallery-item" data-category="rooms">
+            <a href="assets/images/gallery/room-2.jpg" data-lightbox="gallery" data-title="Deluxe Room">
+              <img src="assets/images/gallery/room-2-thumb.jpg" data-src="assets/images/gallery/room-2.jpg" alt="Deluxe Room with city view" loading="lazy">
+              <div class="gallery-item-overlay"><span>Deluxe Room</span></div>
+            </a>
+          </figure>
+          <figure class="gallery-item" data-category="rooms">
+            <a href="assets/images/gallery/room-3.jpg" data-lightbox="gallery" data-title="Presidential Suite">
+              <img src="assets/images/gallery/room-3-thumb.jpg" data-src="assets/images/gallery/room-3.jpg" alt="Presidential Suite living area" loading="lazy">
+              <div class="gallery-item-overlay"><span>Presidential Suite</span></div>
+            </a>
+          </figure>
+          <figure class="gallery-item" data-category="lobby">
+            <a href="assets/images/gallery/lobby-1.jpg" data-lightbox="gallery" data-title="Grand Lobby">
+              <img src="assets/images/gallery/lobby-1-thumb.jpg" data-src="assets/images/gallery/lobby-1.jpg" alt="Hotel lobby with chandelier" loading="lazy">
+              <div class="gallery-item-overlay"><span>Grand Lobby</span></div>
+            </a>
+          </figure>
+          <figure class="gallery-item" data-category="lobby">
+            <a href="assets/images/gallery/lobby-2.jpg" data-lightbox="gallery" data-title="Reception Area">
+              <img src="assets/images/gallery/lobby-2-thumb.jpg" data-src="assets/images/gallery/lobby-2.jpg" alt="Reception desk" loading="lazy">
+              <div class="gallery-item-overlay"><span>Reception Area</span></div>
+            </a>
+          </figure>
+          <figure class="gallery-item" data-category="banquet">
+            <a href="assets/images/gallery/banquet-1.jpg" data-lightbox="gallery" data-title="Wedding Setup">
+              <img src="assets/images/gallery/banquet-1-thumb.jpg" data-src="assets/images/gallery/banquet-1.jpg" alt="Banquet hall wedding decoration" loading="lazy">
+              <div class="gallery-item-overlay"><span>Wedding Setup</span></div>
+            </a>
+          </figure>
+          <figure class="gallery-item" data-category="banquet">
+            <a href="assets/images/gallery/banquet-2.jpg" data-lightbox="gallery" data-title="Corporate Event">
+              <img src="assets/images/gallery/banquet-2-thumb.jpg" data-src="assets/images/gallery/banquet-2.jpg" alt="Corporate event setup" loading="lazy">
+              <div class="gallery-item-overlay"><span>Corporate Event</span></div>
+            </a>
+          </figure>
+          <figure class="gallery-item" data-category="restaurant">
+            <a href="assets/images/gallery/restaurant-1.jpg" data-lightbox="gallery" data-title="The Grand Table">
+              <img src="assets/images/gallery/restaurant-1-thumb.jpg" data-src="assets/images/gallery/restaurant-1.jpg" alt="Restaurant interior" loading="lazy">
+              <div class="gallery-item-overlay"><span>The Grand Table</span></div>
+            </a>
+          </figure>
+          <figure class="gallery-item" data-category="restaurant">
+            <a href="assets/images/gallery/restaurant-2.jpg" data-lightbox="gallery" data-title="Live Cooking Station">
+              <img src="assets/images/gallery/restaurant-2-thumb.jpg" data-src="assets/images/gallery/restaurant-2.jpg" alt="Live cooking counter" loading="lazy">
+              <div class="gallery-item-overlay"><span>Live Cooking Station</span></div>
+            </a>
+          </figure>
+          <figure class="gallery-item" data-category="exterior">
+            <a href="assets/images/gallery/exterior-1.jpg" data-lightbox="gallery" data-title="Hotel Exterior">
+              <img src="assets/images/gallery/exterior-1-thumb.jpg" data-src="assets/images/gallery/exterior-1.jpg" alt="Hotel building exterior night view" loading="lazy">
+              <div class="gallery-item-overlay"><span>Hotel Exterior</span></div>
+            </a>
+          </figure>
+          <figure class="gallery-item" data-category="exterior">
+            <a href="assets/images/gallery/exterior-2.jpg" data-lightbox="gallery" data-title="Swimming Pool">
+              <img src="assets/images/gallery/exterior-2-thumb.jpg" data-src="assets/images/gallery/exterior-2.jpg" alt="Rooftop swimming pool" loading="lazy">
+              <div class="gallery-item-overlay"><span>Swimming Pool</span></div>
+            </a>
+          </figure>
+          <figure class="gallery-item" data-category="exterior">
+            <a href="assets/images/gallery/exterior-3.jpg" data-lightbox="gallery" data-title="Garden Area">
+              <img src="assets/images/gallery/exterior-3-thumb.jpg" data-src="assets/images/gallery/exterior-3.jpg" alt="Hotel garden" loading="lazy">
+              <div class="gallery-item-overlay"><span>Garden Area</span></div>
+            </a>
+          </figure>
+        </div>
+        <p class="gallery-count" style="text-align: center; margin-top: 2rem; color: rgba(var(--text-main-rgb),0.5);"></p>
+        <div style="text-align: center; margin-top: 1rem;">
+          <a href="https://photos.google.com/share/REPLACE-WITH-YOUR-GOOGLE-PHOTOS-ALBUM-LINK" target="_blank" rel="noopener noreferrer" class="neu-btn neu-btn-accent" style="display: inline-flex; align-items: center; gap: 0.6rem; text-decoration: none; padding: 14px 32px;">
+            <i class="fab fa-google" aria-hidden="true"></i> View Full Gallery on Google Photos
+          </a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <h3>GrandStay</h3>
+          <p>Experience luxury, comfort, and world-class hospitality.</p>
+          <div class="footer-social">
+            <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fab fa-instagram" aria-hidden="true"></i></a>
+            <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i class="fab fa-facebook-f" aria-hidden="true"></i></a>
+            <a href="https://youtube.com" target="_blank" rel="noopener noreferrer" aria-label="YouTube"><i class="fab fa-youtube" aria-hidden="true"></i></a>
+            <a href="https://tripadvisor.com" target="_blank" rel="noopener noreferrer" aria-label="TripAdvisor"><i class="fas fa-star" aria-hidden="true"></i></a>
+          </div>
+        </div>
+        <div class="footer-links">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="rooms.html">Our Rooms</a></li>
+            <li><a href="restaurant.html">Restaurant</a></li>
+            <li><a href="banquets.html">Banquets</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h4>Contact Info</h4>
+          <ul>
+            <li><i class="fas fa-map-marker-alt" aria-hidden="true" style="color: var(--accent); margin-right: 0.5rem;"></i> 123 Hotel Road, City Center</li>
+            <li><i class="fas fa-phone" aria-hidden="true" style="color: var(--accent); margin-right: 0.5rem;"></i> <a href="tel:+911234567890">+91 12345 67890</a></li>
+            <li><i class="fas fa-envelope" aria-hidden="true" style="color: var(--accent); margin-right: 0.5rem;"></i> <a href="mailto:info@grandstay.com">info@grandstay.com</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h4>Policies</h4>
+          <ul>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Terms of Service</a></li>
+            <li><a href="#">Cancellation Policy</a></li>
+            <li><a href="#">Data Deletion Request</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p> GrandStay Hotel & Boutique. All rights reserved.</p>
+        <p>Built with <i class="fas fa-heart" style="color: var(--agency-teal);"></i> by <a href="https://REPLACE-WITH-CROSSCLOUDAI-WEBSITE.com" target="_blank" rel="noopener noreferrer" class="agency-brand">CrossCloudAI</a> IT Agency, Patna, Bihar</p>
+      </div>
+    </div>
+  </footer>
+
+  <button class="scroll-to-top" id="scrollToTop" aria-label="Scroll to top" title="Scroll to top">
+    <i class="fas fa-chevron-up" aria-hidden="true"></i>
+  </button>
+
+  <aside class="chat-widget" id="chatWidget" aria-label="AI Chat Assistant">
+    <button class="chat-bubble" id="chatBubble" onclick="toggleChat()" aria-label="Open chat assistant" title="Chat with AI Assistant">
+      <i class="fas fa-robot" aria-hidden="true"></i>
+    </button>
+    <div class="chat-panel" id="chatPanel" role="dialog" aria-labelledby="chatTitle" aria-hidden="true">
+      <div class="chat-header">
+        <div class="chat-header-info">
+          <div class="chat-avatar"><i class="fas fa-robot" aria-hidden="true"></i></div>
+          <div class="chat-header-text">
+            <h4 id="chatTitle">GrandStay Assistant</h4>
+            <span><i class="fas fa-circle" style="color: #4CAF50; font-size: 0.5rem;"></i> Online</span>
+          </div>
+        </div>
+        <div class="chat-header-actions">
+          <button class="chat-header-btn lang-btn" id="langEn" onclick="setLanguage('en')" aria-label="English">EN</button>
+          <button class="chat-header-btn lang-btn" id="langHi" onclick="setLanguage('hi')" aria-label="Hindi">HI</button>
+          <button class="chat-header-btn" onclick="toggleChat()" aria-label="Close chat"><i class="fas fa-times" aria-hidden="true"></i></button>
+        </div>
+      </div>
+      <div class="chat-messages" id="chatMessages" role="log" aria-live="polite" aria-atomic="false"></div>
+      <div class="typing-indicator" id="typingIndicator" style="display: none;" aria-hidden="true"><span></span><span></span><span></span></div>
+      <div class="chat-input-area">
+        <input type="text" class="chat-input" id="chatInput" placeholder="Type your message..." aria-label="Type your message" onkeypress="handleChatKeypress(event)">
+        <button class="chat-send-btn" id="chatSendBtn" onclick="sendChatMessage()" aria-label="Send message"><i class="fas fa-paper-plane" aria-hidden="true"></i></button>
+      </div>
+      <div class="honeypot-field" aria-hidden="true"><input type="text" id="website" name="website" tabindex="-1" autocomplete="off"></div>
+    </div>
+  </aside>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js" integrity="sha512-v2CJ7UaYy4JwqLDIrZUI/4hqeoQieOmAZNXBeQyjo21dadnwR+8ZaIJVT8EE2iyI61OV8e6M8PP2/4hpQINQ/g==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.4/js/lightbox.min.js"></script>
+  <script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
+  <script src="assets/js/main.js"></script>
+  <script src="assets/js/demo-mode.js"></script>
+  <script src="assets/js/widget.js"></script>
+  <script src="assets/js/chatflow.js"></script>
+  <script src="assets/js/gallery.js"></script>
+</body>
+</html>

@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /backend/
+Disallow: /assets/
+
+Sitemap: https://client-domain.com/sitemap.xml
